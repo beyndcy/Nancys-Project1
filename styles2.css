@@ -1,0 +1,145 @@
+/*display: https://www.w3schools.com/css/css_display_visibility.asp
+ * backgroud: https://www.w3schools.com/css/css_background.asp
+ * float: https://www.w3schools.com/css/css_float.asp
+ * inline-block: https://www.w3schools.com/css/css_inline-block.asp
+ * tout sur les bordures: https://www.w3schools.com/css/css_border.asp
+ * bas de page: https://www.w3schools.com/cssref/pr_pos_bottom.php , https://www.w3schools.com/howto/howto_css_fixed_footer.asp
+ * image en background: https://www.w3schools.com/cssref/pr_background-image.php
+ * vertical-align: https://www.w3schools.com/css/css_align.asp
+ * bottom: https://www.w3schools.com/cssref/pr_pos_bottom.php
+ * left: https://www.w3schools.com/cssref/pr_pos_left.php
+ * clear: https://www.w3schools.com/cssref/pr_class_clear.php
+ * */
+a {
+    color: black;
+    font-family: "Noto Sans", sans-serif;
+}
+.bas_page {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
+body {
+    background-image: url("wallpaper1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+div {
+    font-family: "Lora", serif;
+    font-weight: 650;
+}
+.cegep {
+    border-style: ridge;
+    border-width: 10px;
+    border-color: #8c7684;
+    height: 240px;
+    float: right;
+    margin-left: 50px;
+    margin-right: 100px;
+}
+.cgp {
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 50px;
+}
+.fl {
+    display: inline-block;
+    font-size: 20px;
+    margin-left: 680px;
+}
+.floral {
+    border-style: ridge;
+    border-width: 10px;
+    border-color: #8c7684;
+    display: inline-block;
+    height: 280px;
+    margin-left: 50px;
+}
+h1 {
+    font-family: "Alice", serif;
+    font-size: 75px;
+    margin-top: 30px;
+    margin-right: 170px;
+    margin-bottom: 5px;
+    text-align: right;
+}
+h3 {
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.main {
+    color: #000059;
+    display: inline-block;
+    font-size: 28px;
+    padding-left: 20px;
+    vertical-align: top;
+    width: 45%;
+}
+.nancy,
+.nancyii,
+.nancyiii {
+    border-style: ridge;
+    border-width: 10px;
+    border-color: #ac2d7e;
+}
+.nancy {
+    height: 200px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+.nancyii {
+    height: 200px;
+    float: left;
+    margin-left: 15px;
+    margin-top: 0;
+}
+.nancyiii {
+    height: 200px;
+    float: left;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+.pics {
+    float: left;
+    padding-top: 0;
+}
+.second {
+    color: #000059;
+    display: inline-block;
+    font-size: 25px;
+    margin-left: 200px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: left;
+    vertical-align: top;
+    width: 25%;
+}
+table {
+    border-collapse: collapse;
+    width: 20%;
+    height: 100%;
+    margin-left: 50px;
+    margin-top: 2px;
+    margin-bottom: 10px;
+    float: left;
+}
+th,
+td {
+    border: 2px solid black;
+    padding: 5px;
+    text-align: center;
+}
+th {
+    background-color: #ffc0e6;
+}
+td {
+    background-color: #ffe3f4;
+}

@@ -1,0 +1,20 @@
+a {
+    color: black;
+    text-decoration: none;
+}
+body {
+    background-color: #ffd9f0;
+    text-align: center;
+}
+
+.hana {
+    margin: 250px 1px 1px 20px;
+    font-size: 110px;
+}
+h4 {
+    font-size: 40px;
+    margin: 30px;
+}
+.monserrat {
+    font-family: "Montserrat", sans-serif;
+}
